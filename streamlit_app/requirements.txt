@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
+pmdarima
+pystan
+holidays
+convertdate
+lunarcalendar
+setuptools-git
+cmdstanpy
+prophet
